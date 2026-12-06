@@ -465,8 +465,8 @@ importers:
         specifier: ~14.3.0
         version: 14.3.0(size-limit@14.3.0)
       '@storybook-community/storybook-dark-mode':
-        specifier: ^7.0.3
-        version: 7.1.0(@storybook/addon-docs@10.5.10(@types/react-dom@16.9.19)(@types/react@16.14.43)(esbuild@0.28.2)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react-dom@16.14.0(react@16.14.0))(react@16.14.0)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))
+        specifier: ^8.0.0
+        version: 8.0.0(@storybook/addon-docs@10.5.10(@types/react-dom@16.9.19)(@types/react@16.14.43)(esbuild@0.28.2)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react@16.14.0)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))
       '@storybook/addon-docs':
         specifier: ^10.5.10
         version: 10.5.10(@types/react-dom@16.9.19)(@types/react@16.14.43)(esbuild@0.28.2)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0))
@@ -595,8 +595,8 @@ importers:
         specifier: ~14.3.0
         version: 14.3.0(size-limit@14.3.0)
       '@storybook-community/storybook-dark-mode':
-        specifier: ^7.1.0
-        version: 7.1.0(@storybook/addon-docs@10.5.10(@types/react-dom@18.0.9)(@types/react@18.3.28)(esbuild@0.28.2)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))
+        specifier: ^8.0.0
+        version: 8.0.0(@storybook/addon-docs@10.5.10(@types/react-dom@18.0.9)(@types/react@18.3.28)(esbuild@0.28.2)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react@18.2.0)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))
       '@storybook/addon-docs':
         specifier: ^10.5.10
         version: 10.5.10(@types/react-dom@18.0.9)(@types/react@18.3.28)(esbuild@0.28.2)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0))
@@ -2123,11 +2123,12 @@ packages:
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
-  '@storybook-community/storybook-dark-mode@7.1.0':
-    resolution: {integrity: sha512-9rj9yiizSrL3zNJ2UMkJ1NPTNQkrBfLGzQkaXoCPRHw3/l1B9rbsRpCQzLjQzUvHCZhv1YZPROK3A8IgCqx/5Q==}
+  '@storybook-community/storybook-dark-mode@8.0.0':
+    resolution: {integrity: sha512-3cjKozFIus9mMHNtzH31JRr65X5mbpSmYlM2sg5Vhm1YsBSMZx/hFIkOgyXAOpB7vjIWcfMCaZLEk+P+rBzf/g==}
+    engines: {node: '>=20.19.0'}
     peerDependencies:
-      '@storybook/addon-docs': ^10.0.0
-      storybook: ^10.0.0
+      '@storybook/addon-docs': ^11.0.0-0
+      storybook: ^11.0.0-0
     peerDependenciesMeta:
       '@storybook/addon-docs':
         optional: true
@@ -2207,12 +2208,6 @@ packages:
 
   '@storybook/global@5.0.0':
     resolution: {integrity: sha512-FcOqPAXACP0I3oJ/ws6/rrPT9WGhu915Cg8D02a9YxLo0DE9zI+a9A5gRGvmQ09fiWPukqI8ZAEoQEdWUKMQdQ==}
-
-  '@storybook/icons@2.0.1':
-    resolution: {integrity: sha512-/smVjw88yK3CKsiuR71vNgWQ9+NuY2L+e8X7IMrFjexjm6ZR8ULrV2DRkTA61aV6ryefslzHEGDInGpnNeIocg==}
-    peerDependencies:
-      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
   '@storybook/icons@2.1.0':
     resolution: {integrity: sha512-Fxh9vYpX9bQqFeHRiY8h2ApeRGDzRSMLwJwNZ/AIRqnyOKHxRKL+yFe+ctEkVJmuptRE9u1Hrn8ZZNHyfDKKNg==}
@@ -6416,27 +6411,25 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@storybook-community/storybook-dark-mode@7.1.0(@storybook/addon-docs@10.5.10(@types/react-dom@16.9.19)(@types/react@16.14.43)(esbuild@0.28.2)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react-dom@16.14.0(react@16.14.0))(react@16.14.0)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))':
+  '@storybook-community/storybook-dark-mode@8.0.0(@storybook/addon-docs@10.5.10(@types/react-dom@16.9.19)(@types/react@16.14.43)(esbuild@0.28.2)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react@16.14.0)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))':
     dependencies:
-      '@storybook/icons': 2.0.1(react-dom@16.14.0(react@16.14.0))(react@16.14.0)
+      '@storybook/icons': 2.1.0(react@16.14.0)
       dequal: 2.0.3
       storybook: 10.6.2(@types/react@16.14.43)(react@16.14.0)
     optionalDependencies:
       '@storybook/addon-docs': 10.5.10(@types/react-dom@16.9.19)(@types/react@16.14.43)(esbuild@0.28.2)(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0))
     transitivePeerDependencies:
       - react
-      - react-dom
 
-  '@storybook-community/storybook-dark-mode@7.1.0(@storybook/addon-docs@10.5.10(@types/react-dom@18.0.9)(@types/react@18.3.28)(esbuild@0.28.2)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react-dom@18.2.0(react@18.2.0))(react@18.2.0)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))':
+  '@storybook-community/storybook-dark-mode@8.0.0(@storybook/addon-docs@10.5.10(@types/react-dom@18.0.9)(@types/react@18.3.28)(esbuild@0.28.2)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)))(react@18.2.0)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))':
     dependencies:
-      '@storybook/icons': 2.0.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)
+      '@storybook/icons': 2.1.0(react@18.2.0)
       dequal: 2.0.3
       storybook: 10.6.2(@types/react@18.3.28)(react@18.2.0)
     optionalDependencies:
       '@storybook/addon-docs': 10.5.10(@types/react-dom@18.0.9)(@types/react@18.3.28)(esbuild@0.28.2)(storybook@10.6.2(@types/react@18.3.28)(react@18.2.0))(vite@8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0))
     transitivePeerDependencies:
       - react
-      - react-dom
 
   '@storybook/addon-a11y@10.5.10(storybook@10.6.2(@types/react@16.14.43)(react@16.14.0))':
     dependencies:
@@ -6555,16 +6548,6 @@ snapshots:
       vite: 8.3.3(@types/node@24.19.1)(esbuild@0.28.2)(jiti@2.6.1)(yaml@2.9.0)
 
   '@storybook/global@5.0.0': {}
-
-  '@storybook/icons@2.0.1(react-dom@16.14.0(react@16.14.0))(react@16.14.0)':
-    dependencies:
-      react: 16.14.0
-      react-dom: 16.14.0(react@16.14.0)
-
-  '@storybook/icons@2.0.1(react-dom@18.2.0(react@18.2.0))(react@18.2.0)':
-    dependencies:
-      react: 18.2.0
-      react-dom: 18.2.0(react@18.2.0)
 
   '@storybook/icons@2.1.0(react@16.14.0)':
     dependencies:
